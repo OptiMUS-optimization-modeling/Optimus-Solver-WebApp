@@ -78,7 +78,9 @@ def prep_problem_json(state):
 
 
 def run_code(code, data):
+    import textwrap
     local_env = {}
+    code = textwrap.dedent(code)
     print("CODE", code)
     try:
         res = exec(code, local_env, local_env)
