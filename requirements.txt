@@ -33,7 +33,7 @@ googleapis-common-protos==1.62.0
 grpcio==1.60.0
 grpcio-status==1.60.0
 gunicorn==21.2.0
-gurobipy==11.0.0
+gurobipy==12.0.3
 h11==0.14.0
 httpcore==1.0.2
 httplib2==0.22.0
