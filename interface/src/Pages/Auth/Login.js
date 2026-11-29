@@ -117,22 +117,22 @@ const LoginPage = ({ isDark, setIsDark }) => {
   return (
     <div className="h-full">
       <div className="form-container">
-        <div className="w-1/2 text-center mb-6">
-          <p className="text-sm">
-            OptiMUS formulates and solves optimization problems from
-            natural-language descriptions. It uses OpenAI GPT-4o to write the
-            formulation and solver code, and Gurobi to solve the model.
-          </p>
-          <p className="text-sm mt-2">
-            <a className="link link-primary" href="https://arxiv.org/abs/2407.19633" target="_blank" rel="noopener noreferrer">Paper</a>
-            &nbsp;·&nbsp;
-            <a className="link link-primary" href="https://github.com/teshnizi/OptiMUS" target="_blank" rel="noopener noreferrer">Code</a>
-            &nbsp;·&nbsp;
-            <a className="link link-primary" href="https://web.stanford.edu/~udell/optimus" target="_blank" rel="noopener noreferrer">Project page</a>
-          </p>
-        </div>
         <div className="card text-primary-content w-1/2 card-bordered">
           <div className="card-body">
+            <div className="text-center" style={{ padding: "0.5rem 1.5rem 0" }}>
+              <h1 className="text-2xl" style={{ fontWeight: 600 }}>OptiMUS</h1>
+              <p className="text-sm mt-3 mx-auto leading-relaxed" style={{ maxWidth: "28rem", opacity: 0.7 }}>
+                Formulates and solves optimization problems from
+                natural-language descriptions. Uses OpenAI GPT-4o for modeling
+                and code, and Gurobi as the solver.
+              </p>
+              <div className="flex justify-center mt-4 text-sm" style={{ gap: "1.5rem" }}>
+                <a className="link link-primary" href="https://arxiv.org/abs/2407.19633" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a className="link link-primary" href="https://github.com/teshnizi/OptiMUS" target="_blank" rel="noopener noreferrer">Code</a>
+                <a className="link link-primary" href="https://web.stanford.edu/~udell/optimus" target="_blank" rel="noopener noreferrer">Project page</a>
+              </div>
+            </div>
+            <div className="divider" style={{ margin: "1rem 0" }}></div>
             <form onSubmit={handleSubmit} className="login-form">
               <div className="flex justify-center items-center mb-2">
                 <input
