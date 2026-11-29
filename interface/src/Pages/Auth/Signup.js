@@ -83,7 +83,7 @@ const SignupPage = ({ isDark, setIsDark }) => {
                 // });
             })
             .catch((error) => {
-                console.log("Error signing up:", error.code, error.message);
+                console.error("Error signing up:", error.code, error.message);
 
                 if (error.code === "auth/email-already-in-use") {
                     setErrMsg("There is already an account with this email");

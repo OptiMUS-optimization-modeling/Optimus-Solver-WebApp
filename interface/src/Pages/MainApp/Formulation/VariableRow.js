@@ -34,14 +34,12 @@ const VariableRow = ({
       setShapeError(false);
     }
 
-    console.log("Updating variable...");
     try {
       const shapeArray = shape
         .replace(/['[\]]/g, "")
         .split(",")
         .map((item) => item.trim())
         .filter((item) => item.length > 0);
-      console.log("Shape array:", shapeArray);
       fetch(process.env.REACT_APP_BACKEND_URL + "/updateVariable", {
         method: "POST",
         headers: {
@@ -59,7 +57,6 @@ const VariableRow = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Updated variable:", data);
           updateProject();
         });
     } catch (error) {
@@ -87,7 +84,6 @@ const VariableRow = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Deleted Variable:", data);
           updateProject();
         });
     } catch (error) {

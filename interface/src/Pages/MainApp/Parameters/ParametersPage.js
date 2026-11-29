@@ -33,11 +33,9 @@ const ParametersPage = ({
         param.shape === "" ||
         param.definition === ""
       ) {
-        console.log("Parameter is empty", key, param);
         all_pass = false;
       }
       if (!shapeValid(param.shape)) {
-        console.log("Shape is not valid", key, param);
         all_pass = false;
       }
     });
@@ -117,7 +115,6 @@ const ParametersPage = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Deleted Parameter:", data);
           updateProject();
         });
     } catch (error) {
@@ -147,7 +144,6 @@ const ParametersPage = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Added Parameter:", data);
           updateProject();
           setAddButtonContent(<i className="fa fa-plus"></i>);
         });

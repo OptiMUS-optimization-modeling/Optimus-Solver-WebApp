@@ -56,7 +56,6 @@ const AnalysisContainer = ({
     document.getElementById("my_modal_2").showModal();
 
     let callback = (data) => {
-      console.log("Success:", data);
       updateProject();
       setTimeout(() => {
         setIsLoading(false);
@@ -73,7 +72,6 @@ const AnalysisContainer = ({
       setIsAnyLoading(false);
       document.getElementById("my_modal_2").close();
     };
-    console.log(project);
 
     sendPollingRequest(
       {

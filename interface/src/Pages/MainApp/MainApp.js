@@ -32,7 +32,6 @@ function MainApp({ isDark, setIsDark }) {
         }
       );
       const data = await response.json();
-      console.log("Project:", data["project"]);
       setProject(data["project"]);
       setDummyState((prev) => !prev); // Toggle dummy state to force re-render
       return data["project"];
@@ -71,7 +70,6 @@ function MainApp({ isDark, setIsDark }) {
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Reset Project:", data);
           updateProject();
         });
     } catch (error) {
@@ -128,11 +126,11 @@ function MainApp({ isDark, setIsDark }) {
                 {" "}
                 <a
                   className="link"
-                  href="mailto:teshnizi@stanford.edu"
+                  href="mailto:udell@stanford.edu?subject=OptiMUS%20feedback"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Have Feedback?
+                  Feedback
                 </a>
               </p>
             </div>

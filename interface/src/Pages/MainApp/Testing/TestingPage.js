@@ -43,7 +43,6 @@ const TestingPage = ({
     })
       .then((response) => response.json())
       .then((res) => {
-        console.log("Synthesize Success:", res);
         setCode(res.code);
         updateProject();
         setIsSynthesizeLoading(false);
@@ -55,7 +54,6 @@ const TestingPage = ({
   };
 
   const handleRunCodeClick = () => {
-    console.log("Running code with data:", data);
     if (Object.keys(data).length === 0) {
       setModalTitle("Error");
       setModalContent(
@@ -99,7 +97,6 @@ const TestingPage = ({
     })
       .then((response) => response.json())
       .then((data) => {
-        console.log("Run Success:", JSON.stringify(data, null, 2));
         setIsRunLoading(false);
         if (data.run_result.success === false) {
           let error_str = (
@@ -113,13 +110,7 @@ const TestingPage = ({
           setResults(error_str);
           updateProject();
         } else {
-          console.log(
-            "data.run_result.solving_info:",
-            data.run_result.solving_info.objective_value,
-            data.run_result.solving_info.objective_value === null
-          );
           let log_str = null;
-          console.log("COMPT ", data.run_result.solving_info.objective_value);
 
           log_str = (
             <div className="overflow-y-auto">
@@ -167,7 +158,6 @@ const TestingPage = ({
           updateProject();
         }
 
-        console.log("Run Results:", results);
       })
       .catch((error) => {
         setIsRunLoading(false);
@@ -179,7 +169,6 @@ const TestingPage = ({
     setIsFixLoading(true);
 
     const callback = (data) => {
-      console.log("Fix Success:", data);
       updateProject();
       setCode(data.code);
       setIsFixLoading(false);
@@ -238,7 +227,6 @@ const TestingPage = ({
     })
       .then((response) => response.json())
       .then((res) => {
-        console.log("Code Update Success:", res);
         updateProject();
       })
       .catch((error) => {

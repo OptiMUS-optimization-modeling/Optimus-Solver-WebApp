@@ -11,18 +11,18 @@ const TermsOfService = () => {
           Last Updated: Nov 5, 2024
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Welcome to the Optimus Solver WebApp ("Optimus," "the App," "we,"
+          Welcome to the OptiMUS Solver WebApp ("OptiMUS," "the App," "we,"
           "our," or "us"), developed by PhD students at Stanford University as
-          part of a research initiative. Optimus allows users to model and solve
+          part of a research initiative. OptiMUS allows users to model and solve
           optimization problems using the power of Large Language Models (LLMs)
           and other advanced technologies. By accessing or using this App, you
           ("User" or "you") agree to the following Terms of Service. If you do
-          not agree with these terms, please refrain from using Optimus.
+          not agree with these terms, please refrain from using OptiMUS.
         </p>
 
         <h2 className="font-bold mb-2">1. Acceptance of Terms</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          By accessing or using Optimus, you agree to be bound by these Terms of
+          By accessing or using OptiMUS, you agree to be bound by these Terms of
           Service, including any updates we may make from time to time.
           Continued use of the App following any updates implies your acceptance
           of the revised Terms.
@@ -30,16 +30,16 @@ const TermsOfService = () => {
 
         <h2 className="font-bold mb-2">2. License and Permitted Use</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus is provided for educational and research purposes only. Users
+          OptiMUS is provided for educational and research purposes only. Users
           are granted a limited, non-exclusive, non-transferable, and revocable
           license to use the App solely for academic or personal research
-          purposes. Commercial use of Optimus is strictly prohibited unless
+          purposes. Commercial use of OptiMUS is strictly prohibited unless
           explicitly authorized by us.
         </p>
 
         <h2 className="font-bold mb-2">3. Data Privacy and Security</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus processes your data to model and solve optimization problems.
+          OptiMUS processes your data to model and solve optimization problems.
           We do not store user data beyond the duration of each session, and we
           do not use or sell user data for any commercial purposes. However, as
           this App is still a research tool, we cannot guarantee complete data
@@ -49,7 +49,7 @@ const TermsOfService = () => {
 
         <h2 className="font-bold mb-2">4. User Responsibilities</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          As a User of Optimus, you agree to:
+          As a User of OptiMUS, you agree to:
           <ul className="list-disc list-inside">
             <li>Use the App solely for lawful purposes.</li>
             <li>
@@ -57,7 +57,7 @@ const TermsOfService = () => {
               laws or third-party rights.
             </li>
             <li>
-              Respect the intellectual property rights of Optimus, including not
+              Respect the intellectual property rights of OptiMUS, including not
               attempting to reverse-engineer, copy, or commercially exploit any
               aspect of the App.
             </li>
@@ -70,15 +70,15 @@ const TermsOfService = () => {
 
         <h2 className="font-bold mb-2">5. Limitations of Use</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus is designed for educational and research purposes and may
+          OptiMUS is designed for educational and research purposes and may
           contain bugs, errors, or limitations in functionality. Users are
-          advised not to rely solely on Optimus for critical or commercial
+          advised not to rely solely on OptiMUS for critical or commercial
           optimization solutions.
         </p>
 
         <h2 className="font-bold mb-2">6. No Warranty</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus is provided "as-is" without warranties of any kind. To the
+          OptiMUS is provided "as-is" without warranties of any kind. To the
           maximum extent permitted by applicable law, we disclaim all
           warranties, express or implied, including but not limited to, any
           implied warranties of merchantability, fitness for a particular
@@ -87,7 +87,7 @@ const TermsOfService = () => {
 
         <h2 className="font-bold mb-2">7. Limitation of Liability</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          To the fullest extent permitted by law, Optimus, its developers,
+          To the fullest extent permitted by law, OptiMUS, its developers,
           contributors, and Stanford University shall not be liable for any
           indirect, incidental, special, consequential, or exemplary damages,
           including but not limited to, damages for loss of profits, data,
@@ -99,10 +99,10 @@ const TermsOfService = () => {
 
         <h2 className="font-bold mb-2">8. Intellectual Property</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          All intellectual property rights in and to Optimus, including any
+          All intellectual property rights in and to OptiMUS, including any
           underlying technology, content, and data, are owned by the developers,
           contributors, and affiliated institutions. These Terms do not grant
-          you any rights to use the name "Optimus" or any logos, branding, or
+          you any rights to use the name "OptiMUS" or any logos, branding, or
           marks without prior written consent.
         </p>
 
@@ -128,17 +128,17 @@ const TermsOfService = () => {
           These Terms of Service are governed by and construed in accordance
           with the laws of the State of California, United States, without
           regard to its conflict of law principles. Any disputes arising out of
-          or related to these Terms or the use of Optimus shall be subject to
+          or related to these Terms or the use of OptiMUS shall be subject to
           the exclusive jurisdiction of the courts in Santa Clara County,
           California.
         </p>
 
         <h2 className="font-bold mb-2">12. Contact Us</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          For questions regarding these Terms of Service or Optimus, please
+          For questions regarding these Terms of Service or OptiMUS, please
           contact us at{" "}
-          <a href="https://web.stanford.edu/~udell/" className="link">
-            https://web.stanford.edu/~udell/
+          <a href="mailto:udell@stanford.edu" className="link">
+            udell@stanford.edu
           </a>
         </p>
       </div>

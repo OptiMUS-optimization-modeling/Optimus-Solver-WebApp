@@ -16,7 +16,6 @@ const sendPollingRequest = (
   // Function to poll the server at /pollResult/<request_id>
   const pollServer = async () => {
     try {
-      console.log("Polling server for requestId:", requestId);
       const pollResponse = await fetch(
         process.env.REACT_APP_BACKEND_URL + "/pollResult",
         {
@@ -60,14 +59,12 @@ const sendPollingRequest = (
     .then((data) => {
       if (data.received) {
         requestId = data.request_id;
-        console.log("Received requestId:", requestId);
         // Start polling every 3 seconds, at most 20 times
         pollingInterval = setInterval(pollServer, 3000);
 
         // Stop polling after 20 times
         setTimeout(() => {
           clearInterval(pollingInterval);
-          console.log("Polling stopped");
         }, 50 * 3000);
       } else {
         throw new Error("Initial request was not received by the server");

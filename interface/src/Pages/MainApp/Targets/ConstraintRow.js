@@ -36,7 +36,6 @@ const ConstraintRow = ({
             })
                 .then((response) => response.json())
                 .then((data) => {
-                    console.log("Deleted Constraint:", data);
                     updateProject();
                 });
         } catch (error) {

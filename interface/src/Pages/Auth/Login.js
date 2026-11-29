@@ -62,7 +62,7 @@ const LoginPage = ({ isDark, setIsDark }) => {
         // Global auth provider will handle session exchange and navigation
       })
       .catch((error) => {
-        console.log("Error logging in:", error.message);
+        console.error("Error logging in:", error.message);
         if (error.code === "auth/user-not-found") {
           setErrMsg("User not found");
         } else if (error.code === "auth/wrong-password") {
@@ -104,7 +104,7 @@ const LoginPage = ({ isDark, setIsDark }) => {
             <p className="text-error text-sm">Invalid email address</p>
           );
         } else {
-          console.log("Error sending password reset email:", errorMessage);
+          console.error("Error sending password reset email:", errorMessage);
           setResetMsg(
             <p className="text-error text-sm">
               Error sending password reset email
@@ -117,6 +117,20 @@ const LoginPage = ({ isDark, setIsDark }) => {
   return (
     <div className="h-full">
       <div className="form-container">
+        <div className="w-1/2 text-center mb-6">
+          <p className="text-sm">
+            OptiMUS formulates and solves optimization problems from
+            natural-language descriptions. It uses OpenAI GPT-4o to write the
+            formulation and solver code, and Gurobi to solve the model.
+          </p>
+          <p className="text-sm mt-2">
+            <a className="link link-primary" href="https://arxiv.org/abs/2407.19633" target="_blank" rel="noopener noreferrer">Paper</a>
+            &nbsp;·&nbsp;
+            <a className="link link-primary" href="https://github.com/teshnizi/OptiMUS" target="_blank" rel="noopener noreferrer">Code</a>
+            &nbsp;·&nbsp;
+            <a className="link link-primary" href="https://web.stanford.edu/~udell/optimus" target="_blank" rel="noopener noreferrer">Project page</a>
+          </p>
+        </div>
         <div className="card text-primary-content w-1/2 card-bordered">
           <div className="card-body">
             <form onSubmit={handleSubmit} className="login-form">
@@ -167,7 +181,7 @@ const LoginPage = ({ isDark, setIsDark }) => {
               </div>
             </form>
             <div className="flex justify-center items-center text-sm">
-              By using optimus, you agree to our&nbsp;
+              By using OptiMUS, you agree to our&nbsp;
               <Link to="/terms-of-service" className="link link-primary mx-1">
                 Terms of Service
               </Link>

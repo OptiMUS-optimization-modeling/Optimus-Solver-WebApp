@@ -38,7 +38,6 @@ const ParameterRow = ({
       setShapeError(false);
     }
 
-    console.log("Updating parameter...");
     try {
       // shape from string to array of strings
       const shapeArray = shape
@@ -46,7 +45,6 @@ const ParameterRow = ({
         .split(",")
         .map((item) => item.trim())
         .filter((item) => item.length > 0);
-      console.log("Shape array:", shapeArray);
       fetch(process.env.REACT_APP_BACKEND_URL + "/updateParameter", {
         method: "POST",
         headers: {
@@ -63,7 +61,6 @@ const ParameterRow = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Updated parameter:", data);
           updateProject();
         });
     } catch (error) {
