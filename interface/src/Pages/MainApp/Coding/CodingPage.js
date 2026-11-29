@@ -110,7 +110,6 @@ const CodingPage = ({
       // send a query to the backend to formulate the target
       setIsAnyLoading(true);
       const callback = (data) => {
-        console.log("Success:", JSON.stringify(data));
         // updateTargets(data.target);
         // setVariables(data.variables);
         setTimeout(() => {

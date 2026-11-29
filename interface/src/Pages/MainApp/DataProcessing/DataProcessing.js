@@ -44,8 +44,6 @@ const DataProcessingPage = ({
   }, [project.parameters, generateArray]);
 
   useEffect(() => {
-    console.log("JSON INPUT: ", jsonInput);
-    console.log("JSON STRING: ", getJsonString(data));
     setJsonInput(getJsonString(data));
   }, [data]);
 
@@ -67,7 +65,6 @@ const DataProcessingPage = ({
       Object.entries(project.parameters).forEach(([key, param]) => {
         const dataValue = parsedData[param.symbol];
 
-        console.log("Param: ", param.symbol, param.shape, dataValue);
         if (dataValue === undefined) {
           validationErrors.push(`Missing key: ${param.symbol}`);
           return;
@@ -268,7 +265,6 @@ const DataProcessingPage = ({
         );
         document.getElementById("my_modal_2").showModal();
       }
-      console.log(response.parameters);
     } catch (error) {
       event.target.value = null;
       setModalTitle("Error");
@@ -375,7 +371,6 @@ const DataProcessingPage = ({
             onClick={() => {
               const dummy = getDummyData();
               setData(dummy);
-              console.log("JSON STRING: ", getJsonString(dummy));
               setJsonInput(getJsonString(dummy));
               validateJson(getJsonString(dummy));
               setErrors([]);

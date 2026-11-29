@@ -62,7 +62,6 @@ const MainContainer = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Updated Variable:", data);
           updateProject();
         });
     } catch (error) {
@@ -87,19 +86,18 @@ const MainContainer = ({
         .then((response) => response.json())
         .then((data) => {
           if (data.error) {
-            console.log(data.error);
+            console.error(data.error);
             return;
           }
-          console.log("Success:", data);
           updateProject();
         })
         .catch((error) => {
           console.error("Error:", error);
-          console.log("Can't fetch the results :( Error: " + error);
+          console.error("Can't fetch the results :( Error: " + error);
         });
     } catch (error) {
       console.error("Error updating background:", error);
-      console.log("Error updating background!");
+      console.error("Error updating background!");
     }
   };
 
@@ -122,7 +120,6 @@ const MainContainer = ({
             alert(data.error);
             return;
           }
-          console.log("Success:", data);
           updateProject();
         })
         .catch((error) => {
@@ -137,7 +134,6 @@ const MainContainer = ({
 
   const shapeValid = (shape) => {
     try {
-      console.log("Shape:", shape);
       // replace single quotes with double quotes
 
       let shapeList;
@@ -147,7 +143,6 @@ const MainContainer = ({
       } else {
         shapeList = shape;
       }
-      console.log("Shape List:", shapeList);
       if (Array.isArray(shapeList)) {
         shapeList.forEach((element) => {
           if (typeof element !== "string") {
@@ -182,7 +177,6 @@ const MainContainer = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Updated Constraint:", data);
           updateProject();
         });
     } catch (error) {

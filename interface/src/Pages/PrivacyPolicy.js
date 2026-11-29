@@ -10,16 +10,16 @@ const PrivacyPolicy = () => {
         </p>
 
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus Solver WebApp ("Optimus," "the App," "we," "our," or "us")
+          OptiMUS Solver WebApp ("OptiMUS," "the App," "we," "our," or "us")
           values your privacy and is committed to protecting your personal data.
           This Privacy Policy explains how we collect, use, and handle your data
-          when you use Optimus. By using the App, you agree to the collection
+          when you use OptiMUS. By using the App, you agree to the collection
           and use of information in accordance with this policy.
         </p>
 
         <h2 className="font-bold mb-2">1. Information We Collect</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          When you use Optimus, we may collect the following types of
+          When you use OptiMUS, we may collect the following types of
           information:
         </p>
         <ul className="list-disc list-inside mb-4 text-gray-700 leading-relaxed">
@@ -124,7 +124,7 @@ const PrivacyPolicy = () => {
 
         <h2 className="font-bold mb-2">7. Children’s Privacy</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Optimus is intended for use by individuals aged 18 and over. We do not
+          OptiMUS is intended for use by individuals aged 18 and over. We do not
           knowingly collect personal data from children under 18. If you are a
           parent or guardian and believe your child has provided us with
           personal data, please contact us to have the data removed.
@@ -143,13 +143,13 @@ const PrivacyPolicy = () => {
         <p className="text-gray-700 leading-relaxed mb-4">
           If you have any questions about this Privacy Policy, your rights, or
           how we handle your data, please contact us at{" "}
-          <a href="https://web.stanford.edu/~udell/" className="link">
-            https://web.stanford.edu/~udell/
+          <a href="mailto:udell@stanford.edu" className="link">
+            udell@stanford.edu
           </a>
         </p>
 
         <p className="text-gray-700 leading-relaxed mb-4 font-bold">
-          By using the Optimus Solver WebApp, you acknowledge that you have
+          By using the OptiMUS Solver WebApp, you acknowledge that you have
           read, understood, and agree to this Privacy Policy.
         </p>
       </div>

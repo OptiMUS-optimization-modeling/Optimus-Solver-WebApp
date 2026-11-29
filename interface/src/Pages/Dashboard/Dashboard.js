@@ -22,7 +22,6 @@ function Dashboard({ user, isDark, setIsDark }) {
     setLoading(true);
     const projects = await fetchProjects();
     if (projects) {
-      console.log("Projects:", projects);
       setProjects(projects);
     } else {
       setProjects([]);
@@ -40,7 +39,6 @@ function Dashboard({ user, isDark, setIsDark }) {
   };
 
   const handleCreateProject = async () => {
-    console.log("Creating new project...");
     try {
       await createProject(newProjectTitle);
       fetchProjectsCallback();
@@ -50,7 +48,6 @@ function Dashboard({ user, isDark, setIsDark }) {
   };
 
   const handleDeleteProject = async (project_id) => {
-    console.log("Deleting project:", project_id);
     try {
       await deleteProject(project_id);
       fetchProjectsCallback();
@@ -135,7 +132,6 @@ function Dashboard({ user, isDark, setIsDark }) {
             method="dialog"
             onSubmit={(e) => {
               e.preventDefault();
-              console.log("Creating new project...");
               document.getElementById("new_project_modal").close();
             }}
           >
@@ -176,7 +172,6 @@ function Dashboard({ user, isDark, setIsDark }) {
             method="dialog"
             onSubmit={(e) => {
               e.preventDefault();
-              console.log("Deleting project...");
               handleDeleteProject(deleteProjectId);
             }}
           >

@@ -31,7 +31,6 @@ const TargetExtractionPage = ({
 
   // can move to next step if none of the objective and constraint descriptions are empty
   React.useEffect(() => {
-    console.log("project:", project);
     let canMove = true;
     project.objective.forEach((objective) => {
       if (objective.description === "") {
@@ -74,7 +73,6 @@ const TargetExtractionPage = ({
       })
         .then((response) => response.json())
         .then((data) => {
-          console.log("Added Constraint:", data);
           updateProject();
           setAddButtonContent(<i className="fa fa-plus"></i>);
         });
@@ -90,7 +88,6 @@ const TargetExtractionPage = ({
     // send the formatted description to the backend, and get the list of parameters as response
 
     let callback = (data) => {
-      console.log("Success:", data);
 
       updateProject();
 
@@ -107,7 +104,6 @@ const TargetExtractionPage = ({
       setIsAnyLoading(false);
     };
 
-    console.log(project);
     sendPollingRequest(
       {
         "Content-Type": "application/json",

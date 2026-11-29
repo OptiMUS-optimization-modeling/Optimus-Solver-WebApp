@@ -139,7 +139,6 @@ const FormulationPage = ({
       // send a query to the backend to formulate the target
       setIsAnyLoading(true);
       let callback = (data) => {
-        console.log("DONE FORMULATING");
         setTimeout(() => {
           updateProject();
           setIsAnyLoading(false);
